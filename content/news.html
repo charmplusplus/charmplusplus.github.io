@@ -10,6 +10,25 @@ helpc: help
 newsc: news selected newsSelected
 ---
 
+<h3><a name="charm900beta2"></a>Charm++ 9.0.0-beta2</h3>
+12/22/2026
+<p>
+    The second beta of Charm++ 9.0 is available:
+    <a href="https://github.com/charmplusplus/charm/releases/tag/v9.0.0-beta2">v9.0.0-beta2 on GitHub</a>.
+    Charm++ 9.0 runs on reconverse, a new implementation of Converse with LCI as its network
+    layer: programs start without charmrun, every core can run a worker PE, and the same build runs
+    on Slingshot, InfiniBand, Omni-Path and Ethernet. This beta adds one-sided regions for repeated
+    transfers (including GPU memory), asynchronous load balancing and load prediction, new load
+    balancing strategies, MPI interoperation through the program's own MPI, and Windows on ARM64,
+    along with many fixes.
+</p>
+<p>
+    A release candidate follows in early January and Charm++ 9.0.0 around January 13.
+    Please try your application with the beta and report problems on
+    <a href="https://github.com/charmplusplus/charm/issues">GitHub</a>. The list of changes is the
+    "What's new" section of CHANGES in the release.
+</p>
+
 <h3><a name="charm700"></a>Charm++ Release 7.0.0</h3>
 10/25/2021
 <ul>
